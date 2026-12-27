@@ -1,0 +1,10 @@
+name: ara4835
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tailoring Planner — Local tailoring planner with goals, tasks, deadlines and on-device reminders (ARA 4835, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4835:
+    main: src/main.cr
